@@ -1,0 +1,71 @@
+Transaction_ID,Date,Customer_ID,Customer_Name,Customer_Age,Customer_Gender,Customer_Location,iPhone_Model,Units_Sold,Unit_Price_NPR,Total_Sales_NPR,Payment_Method,Stock_Available,Reorder_Level,Supplier_Lead_Time_Days,Customer_Satisfaction_Score,Marketing_Channel,Sales_Rep,Region,Festival_Season
+TXN001,2024-01-05,CUST001,Aarav Sharma,28,Male,Kathmandu,iPhone 15 Pro,2,185000,370000,Cash,45,10,14,5,Social Media,Rajesh KC,Central,No
+TXN002,2024-01-08,CUST002,Priya Thapa,35,,Pokhara,iPhone 14,1,145000,145000,Credit Card,30,8,14,4,Online Ad,Sita Rai,Western,No
+TXN003,2024-01-12,CUST003,Bikash Gurung,22,Male,Kathmandu,iPhone 15,3,165000,495000,Digital Wallet,50,10,14,,Social Media,Rajesh KC,Central,No
+TXN004,2024-01-15,CUST004,Sunita Basnet,41,Female,Lalitpur,iPhone 13,1,125000,125000,Cash,20,8,21,3,Word of Mouth,Anita Shrestha,Central,No
+TXN005,2024-01-20,CUST005,Rohan Adhikari,30,Male,,iPhone 15 Pro Max,1,205000,205000,Credit Card,25,10,14,5,Social Media,Rajesh KC,,No
+TXN006,2024-01-25,CUST006,Manisha Koirala,26,Female,Biratnagar,iPhone 14 Pro,2,170000,340000,Cash,35,8,21,4,Online Ad,Deepak Limbu,Eastern,No
+TXN007,2024-02-02,CUST007,Sanjay Poudel,33,Male,Kathmandu,iPhone 15 Pro,1,185000,185000,Digital Wallet,40,10,14,5,Social Media,Rajesh KC,Central,No
+TXN008,2024-02-05,CUST008,Kavita Maharjan,29,,Bhaktapur,iPhone 13,2,125000,250000,Cash,18,8,21,4,Word of Mouth,Anita Shrestha,Central,No
+TXN009,2024-02-10,CUST009,Niraj Tamang,24,Male,Pokhara,iPhone 15,1,165000,165000,Credit Card,,10,14,4,Online Ad,Sita Rai,Western,No
+TXN010,2024-02-14,CUST010,Alisha Rana,31,Female,Kathmandu,iPhone 15 Pro Max,2,205000,410000,Digital Wallet,22,10,14,5,Social Media,Rajesh KC,Central,No
+TXN011,2024-02-18,CUST011,Dipesh Shrestha,27,Male,Chitwan,iPhone 14,1,145000,145000,Cash,28,8,21,,Word of Mouth,Prem Pandey,Central,No
+TXN012,2024-02-22,CUST012,Reena Joshi,38,Female,Kathmandu,iPhone 13 Pro,1,135000,135000,Credit Card,15,8,14,3,Online Ad,Rajesh KC,Central,No
+TXN013,2024-03-01,CUST013,Amit Karki,45,Male,,iPhone 14 Pro Max,1,195000,195000,Cash,20,10,21,4,Word of Mouth,Deepak Limbu,,No
+TXN014,2024-03-05,CUST014,Sarita Oli,23,Female,Pokhara,iPhone 15,2,165000,330000,Digital Wallet,42,10,14,5,Social Media,Sita Rai,Western,No
+TXN015,2024-03-10,CUST015,Prabin Magar,36,Male,Kathmandu,iPhone 15 Pro,3,185000,555000,Credit Card,38,10,14,5,Social Media,Rajesh KC,Central,No
+TXN016,2024-03-15,CUST016,Nisha Dahal,29,Female,Lalitpur,,1,,145000,Cash,25,8,21,4,Online Ad,Anita Shrestha,Central,No
+TXN017,2024-03-20,CUST017,Suresh Bhattarai,52,Male,Kathmandu,iPhone 13,2,125000,250000,Cash,16,8,21,3,Word of Mouth,Rajesh KC,Central,No
+TXN018,2024-03-25,CUST018,Puja Shrestha,34,,Biratnagar,iPhone 14 Pro,1,170000,170000,Digital Wallet,30,8,21,4,Social Media,Deepak Limbu,Eastern,No
+TXN019,2024-04-02,CUST019,Kiran Acharya,28,Male,Kathmandu,iPhone 15 Pro Max,1,205000,205000,Credit Card,20,10,14,,Social Media,Rajesh KC,Central,No
+TXN020,2024-04-08,CUST020,Binita Yadav,33,Female,Janakpur,iPhone 14,2,145000,290000,Cash,22,8,21,4,Online Ad,Prem Pandey,Central,No
+TXN021,2024-04-12,CUST021,Sandesh Hamal,26,Male,Pokhara,iPhone 15,1,165000,165000,Digital Wallet,38,10,14,5,Social Media,Sita Rai,Western,No
+TXN022,2024-04-18,CUST022,Anjali Rai,30,Female,Kathmandu,iPhone 15 Pro,2,185000,370000,Credit Card,35,10,14,5,Social Media,Rajesh KC,Central,No
+TXN023,2024-04-22,CUST023,Ramesh Gurung,44,Male,,iPhone 13 Pro,1,135000,135000,Cash,,8,14,3,Word of Mouth,Anita Shrestha,,No
+TXN024,2024-04-28,CUST024,Smrita Lama,27,Female,Kathmandu,iPhone 14 Pro Max,1,195000,195000,Digital Wallet,18,10,21,4,Online Ad,Rajesh KC,Central,No
+TXN025,2024-05-03,CUST025,Nabin Pandey,31,Male,Butwal,iPhone 15,2,165000,330000,Cash,40,10,14,4,Social Media,Prem Pandey,Western,No
+TXN026,2024-05-08,CUST026,Roshani Thapa,25,Female,Kathmandu,iPhone 15 Pro,1,185000,185000,Credit Card,32,10,14,5,Social Media,Rajesh KC,Central,No
+TXN027,2024-05-14,CUST027,Bipin Khatri,38,,Pokhara,iPhone 14,2,145000,290000,Digital Wallet,28,8,14,,Online Ad,Sita Rai,Western,No
+TXN028,2024-05-20,CUST028,Kabita Pun,29,Female,Lalitpur,iPhone 13,1,125000,125000,Cash,14,8,21,3,Word of Mouth,Anita Shrestha,Central,No
+TXN029,2024-05-25,CUST029,Suman Shrestha,42,Male,Kathmandu,iPhone 15 Pro Max,2,205000,410000,Credit Card,19,10,14,5,Social Media,Rajesh KC,Central,No
+TXN030,2024-06-02,CUST030,Prerna Jha,36,Female,,iPhone 14 Pro,1,170000,170000,Digital Wallet,26,8,21,4,Online Ad,Deepak Limbu,,No
+TXN031,2024-06-08,CUST031,Anil Shrestha,23,Male,Kathmandu,iPhone 15,3,165000,495000,Cash,45,10,14,5,Social Media,Rajesh KC,Central,No
+TXN032,2024-06-14,CUST032,Sushila Tamang,31,Female,Dharan,iPhone 14,1,145000,145000,Credit Card,22,8,21,4,Online Ad,Deepak Limbu,Eastern,No
+TXN033,2024-06-20,CUST033,Prakash Oli,47,Male,Kathmandu,iPhone 13 Pro,2,135000,270000,Cash,,8,14,3,Word of Mouth,Rajesh KC,Central,No
+TXN034,2024-06-25,CUST034,Menuka Gurung,28,,Pokhara,iPhone 15 Pro,1,185000,185000,Digital Wallet,30,10,14,5,Social Media,Sita Rai,Western,No
+TXN035,2024-07-03,CUST035,Bishnu Adhikari,34,Male,Kathmandu,iPhone 15 Pro Max,1,205000,205000,Credit Card,17,10,14,,Social Media,Rajesh KC,Central,No
+TXN036,2024-07-10,CUST036,Laxmi Karmacharya,40,Female,Lalitpur,iPhone 14 Pro Max,1,195000,195000,Cash,21,10,21,4,Word of Mouth,Anita Shrestha,Central,No
+TXN037,2024-07-15,CUST037,Dipak Basnet,26,Male,,iPhone 15,2,165000,330000,Digital Wallet,36,10,14,4,Social Media,Rajesh KC,,No
+TXN038,2024-07-22,CUST038,Gita Rana,33,Female,Biratnagar,iPhone 14,1,145000,145000,Credit Card,24,8,21,4,Online Ad,Deepak Limbu,Eastern,No
+TXN039,2024-07-28,CUST039,Manoj Koirala,29,Male,Kathmandu,iPhone 13,3,125000,375000,Cash,12,8,21,3,Word of Mouth,Rajesh KC,Central,No
+TXN040,2024-08-04,CUST040,Poonam Shrestha,27,Female,Pokhara,iPhone 15 Pro,2,185000,370000,Digital Wallet,28,10,14,5,Social Media,Sita Rai,Western,No
+TXN041,2024-08-10,CUST041,Ramesh Poudel,50,Male,Kathmandu,iPhone 14 Pro,1,170000,170000,Credit Card,,8,21,4,Online Ad,Rajesh KC,Central,No
+TXN042,2024-08-16,CUST042,Nita Maharjan,35,,Bhaktapur,iPhone 15,1,165000,165000,Cash,33,10,14,4,Social Media,Anita Shrestha,Central,No
+TXN043,2024-08-22,CUST043,Bikram Rai,31,Male,Dharan,iPhone 13 Pro,2,135000,270000,Digital Wallet,18,8,14,,Word of Mouth,Deepak Limbu,Eastern,No
+TXN044,2024-08-28,CUST044,Sabina Thapa,24,Female,Kathmandu,iPhone 15 Pro Max,1,205000,205000,Credit Card,15,10,14,5,Social Media,Rajesh KC,Central,No
+TXN045,2024-09-04,CUST045,Gopal Sharma,43,Male,,iPhone 14,2,145000,290000,Cash,27,8,21,3,Word of Mouth,Prem Pandey,,No
+TXN046,2024-09-10,CUST046,Rupa Khadka,38,Female,Pokhara,iPhone 15 Pro,1,185000,185000,Digital Wallet,25,10,14,5,Social Media,Sita Rai,Western,No
+TXN047,2024-09-16,CUST047,Saroj Malla,28,Male,Kathmandu,iPhone 15,2,165000,330000,Credit Card,40,10,14,4,Social Media,Rajesh KC,Central,No
+TXN048,2024-09-22,CUST048,Kriti Acharya,32,Female,Lalitpur,iPhone 14 Pro Max,1,195000,195000,Cash,16,10,21,4,Online Ad,Anita Shrestha,Central,No
+TXN049,2024-09-28,CUST049,Narayan Bhattarai,55,Male,Kathmandu,iPhone 13,1,125000,125000,Cash,,8,21,3,Word of Mouth,Rajesh KC,Central,No
+TXN050,2024-10-05,CUST050,Sweta Lama,26,Female,Biratnagar,iPhone 15 Pro,2,185000,370000,Digital Wallet,22,10,14,5,Social Media,Deepak Limbu,Eastern,Yes
+TXN051,2024-10-08,CUST051,Hemant Gurung,30,Male,Kathmandu,iPhone 15 Pro Max,3,205000,615000,Credit Card,18,10,14,5,Social Media,Rajesh KC,Central,Yes
+TXN052,2024-10-12,CUST052,Anupama Rai,27,Female,Pokhara,iPhone 15,4,165000,660000,Cash,35,10,14,,Social Media,Sita Rai,Western,Yes
+TXN053,2024-10-15,CUST053,Sunil Karki,34,Male,,iPhone 14 Pro,2,170000,340000,Digital Wallet,28,8,21,4,Online Ad,Deepak Limbu,,Yes
+TXN054,2024-10-18,CUST054,Mina Shrestha,29,,Kathmandu,iPhone 15 Pro,5,185000,925000,Credit Card,14,10,14,5,Social Media,Rajesh KC,Central,Yes
+TXN055,2024-10-22,CUST055,Aashish Thapa,22,Male,Lalitpur,iPhone 14,3,145000,435000,Cash,20,8,21,4,Word of Mouth,Anita Shrestha,Central,Yes
+TXN056,2024-10-25,CUST056,Sunita Rana,45,Female,Kathmandu,iPhone 13 Pro,2,135000,270000,Digital Wallet,,8,14,3,Social Media,Rajesh KC,Central,Yes
+TXN057,2024-10-28,CUST057,Deepak Joshi,38,Male,Chitwan,iPhone 15,3,165000,495000,Credit Card,30,10,14,4,Online Ad,Prem Pandey,Central,Yes
+TXN058,2024-11-02,CUST058,Babita Tamang,31,Female,Pokhara,iPhone 15 Pro,4,185000,740000,Cash,25,10,14,5,Social Media,Sita Rai,Western,Yes
+TXN059,2024-11-05,CUST059,Rajan Shrestha,26,Male,Kathmandu,iPhone 15 Pro Max,2,205000,410000,Digital Wallet,12,10,14,5,Social Media,Rajesh KC,Central,Yes
+TXN060,2024-11-08,CUST060,Pabitra Paudel,33,,Biratnagar,iPhone 14 Pro Max,1,195000,195000,Credit Card,18,10,21,,Online Ad,Deepak Limbu,Eastern,Yes
+TXN061,2024-11-12,CUST061,Milan Adhikari,40,Male,Kathmandu,iPhone 15,5,165000,825000,Cash,38,10,14,5,Social Media,Rajesh KC,Central,Yes
+TXN062,2024-11-15,CUST062,Srijana Koirala,28,Female,,iPhone 14,2,145000,290000,Digital Wallet,22,8,21,4,Word of Mouth,Anita Shrestha,,Yes
+TXN063,2024-11-18,CUST063,Tilak Khatri,35,Male,Kathmandu,iPhone 15 Pro,6,185000,1110000,Credit Card,10,10,14,5,Social Media,Rajesh KC,Central,Yes
+TXN064,2024-11-22,CUST064,Kamala Basnet,50,Female,Lalitpur,iPhone 13,2,125000,250000,Cash,,8,21,3,Word of Mouth,Anita Shrestha,Central,Yes
+TXN065,2024-11-25,CUST065,Sagar Magar,24,Male,Pokhara,iPhone 15 Pro Max,3,205000,615000,Digital Wallet,20,10,14,5,Social Media,Sita Rai,Western,Yes
+TXN066,2024-11-28,CUST066,Rekha Sharma,37,Female,Kathmandu,iPhone 14 Pro,2,170000,340000,Credit Card,15,8,21,4,Online Ad,Rajesh KC,Central,Yes
+TXN067,2024-12-03,CUST067,Naresh Tamang,29,Male,Dharan,iPhone 15,3,165000,495000,Cash,28,10,14,,Social Media,Deepak Limbu,Eastern,No
+TXN068,2024-12-08,CUST068,Champa Rai,32,Female,Kathmandu,iPhone 15 Pro,2,185000,370000,Digital Wallet,35,10,14,5,Social Media,Rajesh KC,Central,No
+TXN069,2024-12-14,CUST069,Binod Sharma,48,Male,,iPhone 14,1,145000,145000,Credit Card,20,8,21,3,Word of Mouth,Prem Pandey,,No
+TXN070,2024-12-20,CUST070,Durga Shrestha,27,Female,Pokhara,iPhone 15 Pro Max,1,205000,205000,Cash,18,10,14,5,Social Media,Sita Rai,Western,No
